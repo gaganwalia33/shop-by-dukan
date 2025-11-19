@@ -1,0 +1,37 @@
+.category-filter {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2rem;
+}
+
+.category-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  border: 2px solid #e5e5e5;
+  background-color: white;
+  border-radius: 2rem;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-size: 0.95rem;
+}
+
+.category-button:hover {
+  border-color: rgb(113, 191, 201);
+}
+
+.category-button.active {
+  background-color: rgb(113, 191, 201);
+  border-color: rgb(113, 191, 201);
+  color: white;
+}
+
+.category-icon {
+  font-size: 1.25rem;
+}
+
+.category-name {
+  font-weight: 500;
+}

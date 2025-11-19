@@ -1,0 +1,59 @@
+.page {
+  min-height: 100vh;
+  background-color: white;
+}
+
+.all-shops {
+  padding: 4rem 0;
+  background-color: #f9f9f9;
+}
+
+.all-shops-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.all-shops-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.all-shops-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+.all-shops-subtitle {
+  font-size: 1.125rem;
+  color: #666;
+  margin-bottom: 2rem;
+}
+
+.shops-count {
+  color: #666;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.shops-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+@media (max-width: 768px) {
+  .all-shops-container {
+    padding: 0 1rem;
+  }
+  
+  .all-shops-title {
+    font-size: 2rem;
+  }
+  
+  .shops-grid {
+    grid-template-columns: 1fr;
+  }
+}
